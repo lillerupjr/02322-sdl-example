@@ -1,6 +1,4 @@
-# Minimal SDL Rectangle Example
-
-This repo is now reduced to the bare minimum needed to open an SDL window and draw one rectangle.
+# SDL Rectangle Example
 
 The main loop clears the screen, calls `rectangle_draw(renderer, &rectangle);`, and presents the frame.
 
@@ -62,36 +60,11 @@ Different compilers may default to different versions. That can cause confusing 
 
 ### What we use in this project
 
-This project explicitly compiles with:
+This project compiles with:
 
 ```bash
 -std=c11 -Wall -Wextra -pedantic
 ```
-
-This gives:
-
-- consistent behavior across systems
-- access to modern C features
-- useful warnings to help catch mistakes early
-
-### Why we chose C11
-
-We chose C11 because:
-
-- it is widely supported on major platforms
-- it avoids older language restrictions
-- it is simple enough for beginners
-- it works well with SDL2
-
-### Common problem this avoids
-
-Without specifying a standard, a compiler might default to an older version like C89.
-
-That can cause errors such as:
-
-- `bool` not recognized
-- variable declarations not allowed inside loops
-- unexpected compiler warnings or behavior
 
 ### If something does not compile
 
