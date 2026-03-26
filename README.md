@@ -16,3 +16,4 @@ The main loop clears the screen, calls `rectangle_draw(renderer, &rectangle);`, 
 Open the project in CLion and run the `YukonSDL` target.
 
 The app should open a window with a green background and one white rectangle.
+# 02322-sdl-example
